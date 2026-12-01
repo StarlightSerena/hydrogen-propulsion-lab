@@ -1,0 +1,40 @@
+export interface Topic { id: string; title: string; text: string[]; diagram: string[] }
+
+export const TOPICS: Topic[] = [
+  { id: 'turbofan', title: 'How a turbofan works', text: ['A fan at the front pushes air into two paths: a core path that is compressed, burned with fuel and expanded through turbines, and a bypass path that flows around the core.', 'The turbines drive the fan and compressors; the accelerated air and exhaust produce thrust.'], diagram: ['Fan', 'Compressor', 'Combustor', 'Turbine', 'Nozzle'] },
+  { id: 'h2comb', title: 'What is hydrogen combustion?', text: ['Hydrogen burns with oxygen: 2H₂ + O₂ → 2H₂O + energy. In a gas turbine it replaces kerosene as the heat source.', 'No CO₂ comes from the fuel, but high flame temperatures can still produce NOx, and the exhaust contains more water vapour.'], diagram: ['H₂ + air', 'Flame', 'Water vapour + heat'] },
+  { id: 'lh2', title: 'What is liquid hydrogen?', text: ['Hydrogen cooled to about −253 °C becomes a liquid, which is far denser than the gas and practical to carry on board.', 'It remains very light but takes up much more volume than kerosene for the same energy.'], diagram: ['H₂ gas', 'Cooling / liquefaction', 'Liquid H₂'] },
+  { id: 'turbine', title: 'How does a turbine work?', text: ['Hot, high-pressure gas flows over curved blades and pushes them round, like wind on a windmill but far more powerful.', 'The spinning shaft delivers power to the compressor and fan.'], diagram: ['Hot gas', 'Blades turn', 'Shaft power'] },
+  { id: 'cryo', title: 'What is cryogenic cooling?', text: ['Cryogenic means very low temperature, usually below about −150 °C. Liquid hydrogen is one of the coldest practical fluids.', 'Aircraft concepts might also use it to cool electrical machines, reducing resistance.'], diagram: ['Cold fluid', 'Heat absorbed', 'Cooler component'] },
+  { id: 'hybrid', title: 'What is hybrid-electric propulsion?', text: ['A hybrid-electric system pairs a gas turbine with electric machines. The turbine can drive a generator, and motors can add power to the propulsors.', 'The aim is to run the turbine at its most efficient point and recover or share energy.'], diagram: ['Turbine', 'Generator', 'Power electronics', 'Motors'] },
+  { id: 'saf', title: 'What is sustainable aviation fuel?', text: ['SAF is jet fuel made from waste oils, biomass or other non-fossil routes, or from captured CO₂ and hydrogen.', 'It is chemically similar to kerosene, so existing aircraft can use it at approved blend levels.'], diagram: ['Feedstock', 'Processing', 'Drop-in fuel'] },
+  { id: 'thrust', title: 'What is thrust?', text: ['Thrust is the forward force produced when an engine accelerates air or gas backward.', 'Roughly, thrust equals mass flow multiplied by the increase in velocity.'], diagram: ['Gas accelerated back', 'Reaction force', 'Aircraft pushed forward'] },
+  { id: 'twin', title: 'What is a digital twin?', text: ['A digital twin is a virtual copy of a machine that receives real sensor data. Engineers use it to monitor health and test scenarios.', 'Combined with machine learning, it can flag unusual patterns early.'], diagram: ['Sensors', 'Virtual model', 'Insight and alerts'] },
+]
+
+export const GLOSSARY: [string, string][] = [
+  ['Bypass ratio', 'Mass of air flowing around the core divided by the mass flowing through it.'],
+  ['Boil-off', 'Hydrogen vapour produced when heat leaks into a cryogenic tank.'],
+  ['Combustor', 'The chamber in which fuel burns with compressed air.'],
+  ['Compressor stage', 'One rotating blade row plus its fixed vane row.'],
+  ['Cryogenic', 'Relating to very low temperatures.'],
+  ['Cutaway', 'A view with part of the outer shell removed to show the inside.'],
+  ['Digital twin', 'Virtual model updated by real-world data.'],
+  ['Equivalence ratio (φ)', 'Actual fuel-air ratio divided by the stoichiometric ratio; below 1 is lean.'],
+  ['Flashback', 'Flame travelling upstream into the fuel-air mixing region.'],
+  ['Flame speed', 'How fast a flame front moves through an unburned mixture.'],
+  ['HPC / HPT', 'High-pressure compressor / turbine, linked by the high-pressure shaft.'],
+  ['Hybrid-electric', 'Propulsion using both combustion and electric power.'],
+  ['LPC / LPT', 'Low-pressure compressor / turbine, linked to the fan by the low-pressure shaft.'],
+  ['Liquid hydrogen (LH₂)', 'Hydrogen cooled below about −253 °C.'],
+  ['Nacelle', 'The streamlined housing around the engine.'],
+  ['NOx', 'Nitrogen oxides formed at high flame temperatures.'],
+  ['Nozzle', 'Passage that accelerates exhaust gas.'],
+  ['Pressure ratio', 'Compressor exit pressure divided by inlet pressure.'],
+  ['SAF', 'Sustainable aviation fuel.'],
+  ['Stall (compressor)', 'Breakdown of smooth airflow over compressor blades.'],
+  ['Stoichiometric', 'Exactly enough air to burn all the fuel.'],
+  ['Thrust', 'Forward force produced by the engine.'],
+  ['Turbofan', 'Gas turbine that drives a large ducted fan.'],
+  ['Vacuum insulation', 'Gap with most air removed to reduce heat transfer.'],
+]
